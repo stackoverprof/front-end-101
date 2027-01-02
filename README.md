@@ -1,5 +1,5 @@
 # KEYNOTES
-Slide decks from my talks. Click a cover to open the deck.
+Things I learned at work, shared as slides. Click a cover to open the deck.
 
 ## [You Are the Bottleneck](you-are-the-bottleneck/README.md)
 What a year of working with AI agents taught me about delegating. 2027
