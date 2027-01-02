@@ -1,36 +1,14 @@
-# FRONT END 101
-An introduction to the world of Front-End Development
+# KEYNOTES
+Slide decks from my talks. Click a cover to open the deck.
 
-![](/assets/01.png)
-![](/assets/02.png)
-![](/assets/03.png)
-![](/assets/04.png)
-![](/assets/05.png)
-![](/assets/06.png)
-![](/assets/07.png)
-![](/assets/08.png)
-![](/assets/09.png)
-![](/assets/10.png)
-![](/assets/11.png)
-![](/assets/12.png)
-![](/assets/13.png)
-![](/assets/14.png)
-![](/assets/15.png)
-![](/assets/16.png)
-![](/assets/17.png)
-![](/assets/18.png)
-![](/assets/19.png)
-![](/assets/20.png)
-![](/assets/21.png)
-![](/assets/22.png)
-![](/assets/23.png)
-![](/assets/24.png)
-![](/assets/25.png)
-![](/assets/26.png)
-![](/assets/27.png)
-![](/assets/28.png)
-![](/assets/29.png)
-![](/assets/30.png)
+## [You Are the Bottleneck](you-are-the-bottleneck/README.md)
+What a year of working with AI agents taught me about delegating. 2027
 
-Made with ❤️ and [![](https://img.shields.io/badge/FIGMA%20-%23F24E1E.svg?&style=flat&logo=figma&logoColor=white)](https://figma.com) 
+[![You Are the Bottleneck](you-are-the-bottleneck/assets/01.png)](you-are-the-bottleneck/README.md)
+
+## [Front End 101](front-end-101/README.md)
+An introduction to the world of Front-End Development. 2021
+
+[![Front End 101](front-end-101/assets/01.png)](front-end-101/README.md)
+
 #### by R.Bintang Bagus Putra Angkasa

@@ -1,0 +1,40 @@
+# YOU ARE THE BOTTLENECK
+What a year of working with AI agents taught me about delegating
+
+![You Are the Bottleneck](assets/01.png)
+![37 pull requests in January, 502 in December](assets/02.png)
+![My year in merged pull requests](assets/03.png)
+![Struggling? You’re in good company.](assets/04.png)
+![Seven rungs, a bit more trust on each](assets/05.png)
+![Cursor: my first agent](assets/06.png)
+![One session, watched closely](assets/07.png)
+![Six sessions, busy everywhere](assets/08.png)
+![Runway: I built my own cockpit](assets/09.png)
+![One session for every issue](assets/10.png)
+![Clusters: a pilot with a crew](assets/11.png)
+![Is your own tool burning all those tokens?](assets/12.png)
+![Then I let go of my own tool](assets/13.png)
+![The structure was the value, not the tool](assets/14.png)
+![My team today](assets/15.png)
+![Four things that hold it together](assets/16.png)
+![Three rules my agents read](assets/17.png)
+![Can I hand this over?](assets/18.png)
+![One task I give away completely](assets/19.png)
+![I stopped checking one by one](assets/20.png)
+![What I give away, what I keep](assets/21.png)
+![Fewer misunderstandings, too](assets/22.png)
+![The same fix, built twice](assets/23.png)
+![One odd order among more than a thousand](assets/24.png)
+![Developer, then foreman](assets/25.png)
+![The agents get an upgrade every few months. Do you?](assets/26.png)
+![On Monday: find your rung, climb one](assets/27.png)
+![Find your rung. Climb one.](assets/28.png)
+![Sources](assets/29.png)
+
+### Sources
+- [METR, July 2025](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) and its [February 2026 update](https://metr.org/blog/2026-02-24-uplift-update/)
+- [DORA 2025](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report)
+- [Addy Osmani, Conductors to orchestrators](https://addyosmani.com/blog/future-agentic-coding/)
+- [Runway](https://github.com/stackoverprof/runway)
+
+#### by R.Bintang Bagus Putra Angkasa
